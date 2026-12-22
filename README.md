@@ -1,8 +1,4 @@
-![Wanyuan Zhang · Java 后端、开源与 AI 应用](./assets/header.svg)
-
-你好，我是 **Wanyuan Zhang**。我用 Java 和 Spring Boot 做后端开发，也做自己用得上的 AI 工具。
-
-我对分布式系统里的**局部故障**特别感兴趣。比如，两个注册中心只有一个可用时，服务还能启动吗？如果一个 Broker 没有返回数据，监控里的「零积压」还可信吗？下面是我为这些问题写的代码和测试。
+你好，我是 **Wanyuan Zhang**。
 
 ## 开源贡献
 
