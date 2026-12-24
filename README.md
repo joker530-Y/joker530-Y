@@ -1,5 +1,3 @@
-![Wanyuan Zhang · Java 后端、开源与 AI 应用](./assets/header.svg)
-
 你好，我是 **Wanyuan Zhang**，目前寻找 **Java 后端研发（校招 / 实习）** 机会，同时关注 **AI 工程应用** 落地。
 
 - **核心技术栈**：Java · Spring Boot · MySQL · Redis · RabbitMQ · Dubbo · RocketMQ
