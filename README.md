@@ -1,9 +1,4 @@
-你好，我是 **Wanyuan Zhang**，目前寻找 **Java 后端研发（校招 / 实习）** 机会，同时关注 **AI 工程应用** 落地。
-
-- **核心技术栈**：Java · Spring Boot · MySQL · Redis · RabbitMQ · Dubbo · RocketMQ
-- **关注方向**：分布式系统的**局部故障隔离与可观测性**、高并发链路优化、实用型 AI 工具开发
-
----
+你好，我叫张万远。
 
 ## 开源贡献
 
