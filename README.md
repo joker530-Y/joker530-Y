@@ -1,32 +1,72 @@
-你好，我是 **Wanyuan Zhang**。
+![Wanyuan Zhang · Java 后端、开源与 AI 应用](./assets/header.svg)
+
+你好，我是 **Wanyuan Zhang**，目前寻找 **Java 后端研发（校招 / 实习）** 机会，同时关注 **AI 工程应用** 落地。
+
+- **核心技术栈**：Java · Spring Boot · MySQL · Redis · RabbitMQ · Dubbo · RocketMQ
+- **关注方向**：分布式系统的**局部故障隔离与可观测性**、高并发链路优化、实用型 AI 工具开发
+
+---
 
 ## 开源贡献
 
-- **[Apache Dubbo #16778](https://github.com/apache/dubbo/pull/16778) · Open**<br>
-  隔离单个注册中心的订阅失败，让消费者继续通过可用的注册中心发现服务，并在故障恢复后重试订阅。
-- **[Apache RocketMQ #11744](https://github.com/apache/rocketmq/pull/11744) · Draft**<br>
-  在消费积压查询中标明结果是否完整，区分「确实为零」和「部分 Broker 未响应」。
-- **[Redis Lettuce #4081](https://github.com/redis/lettuce/pull/4081) · Open**<br>
-  单独设置连接初始化超时，给 TLS 和 Redis 握手留足时间，同时保留较短的命令超时。
+<!-- PR_LIST:START -->
+### 已合并（Merged · 6）
 
-**已合并 · AntV**　我用 AntV G2 的 29 个 PR 做了交互作品[《等一次合并，要多久？》](https://github.com/antvis/GPT-Vis/pull/509)，还为 AVA 编写了[共享单车供需与调度时机示例](https://github.com/antvis/AVA/pull/1182)。
+- **[Apache Dubbo #16774](https://github.com/apache/dubbo/pull/16774)** · `2026-12-22` · `Java / RPC`<br>
+  为 Triple HTTP/2 协议补齐只读模式（advisory GOAWAY）行为验证测试，确保服务端进入只读态时不会提前触发完整关闭握手，直到显式 close。
+- **[AntV AVA #1205](https://github.com/antvis/AVA/pull/1205)** · `2026-12-24` · `DuckDB / TypeScript`<br>
+  新增 Sentry Cloud 只读 DuckDB 数据源适配器（+1,156/-1），支持按事件次数与受影响用户数双维度排查线上异常。
+- **[AntV AVA #1182](https://github.com/antvis/AVA/pull/1182)** · `2026-12-22` · `示例与文档`<br>
+  编写共享单车供需与调度时机分析示例。
+- **[AntV G2Plot #3959](https://github.com/antvis/G2Plot/pull/3959)** · `2026-12-23` · `工程分析场景`<br>
+  新增路由级 JS 产物体积诊断分析场景，对比拆分 vendor chunk 后各路由首屏加载变化。
+- **[AntV G2Plot #3951](https://github.com/antvis/G2Plot/pull/3951)** · `2026-12-22` · `工程分析场景`<br>
+  新增 CI 重跑耗时排查复合分析场景，区分追加机器分钟最多与最需优先排查的失败任务。
+- **[AntV GPT-Vis #509](https://github.com/antvis/GPT-Vis/pull/509)** · `2026-12-18` · `数据可视化`<br>
+  基于 AntV G2 的 29 个 PR 数据制作交互作品《等一次合并，要多久？》。
 
-[查看全部公开 PR 和最新进展 →](https://github.com/search?q=author%3Ajoker530-Y+is%3Apr+is%3Apublic&type=pullrequests)
+### 审核中（In Review · 6）
+
+- **[Apache Dubbo #16781](https://github.com/apache/dubbo/pull/16781)** · `Open` · `Java / 多注册中心`<br>
+  多注册中心场景下隔离单个注册中心的 Provider 注册与元数据刷新异常，避免波及健康注册中心，并修复恢复后 Dubbo 与 Nacos 状态不一致问题。
+- **[Apache Dubbo #16785](https://github.com/apache/dubbo/pull/16785)** · `Open` · `Java / 优雅停机`<br>
+  为元数据上报关闭路径增加重试调度守卫，避免停机阶段的延迟写入失败引发二次异常。
+- **[Apache Dubbo #16778](https://github.com/apache/dubbo/pull/16778)** · `Open` · `Java / 服务发现`<br>
+  双 Nacos 注册中心且 `registry.check=false` 时隔离失败的服务发现订阅，让消费者继续通过健康注册中心启动，并在故障恢复后自动重试。
+- **[Redis Lettuce #4081](https://github.com/redis/lettuce/pull/4081)** · `Open` · `Java / Redis 客户端`<br>
+  新增 `ClientOptions.Builder.connectionInitializationTimeout(Duration)`，独立配置连接初始化超时，兼顾 TLS / Redis 握手与较短的命令超时。
+- **[MySQL Server #958](https://github.com/mysql/mysql-server/pull/958)** · `Open` · `MySQL / 复制`<br>
+  唯一键变更场景下按事件顺序应用 Update_rows，避免主从复制回放冲突。
+- **[Apache RocketMQ #11744](https://github.com/apache/rocketmq/pull/11744)**（配套 [rocketmq-apis #118](https://github.com/apache/rocketmq-apis/pull/118)） · `Draft` · `Java / 消息队列`<br>
+  在消费积压查询响应中显式返回结果完整性标记，区分「真实零积压」与「部分 Broker 未响应」。
+<!-- PR_LIST:END -->
+
+[查看全部公开 PR 与最新评审进展 →](https://github.com/search?q=author%3Ajoker530-Y+is%3Apr+is%3Apublic&type=pullrequests)
+
+---
 
 ## 代表项目
 
-### [Mall](https://github.com/joker530-Y/Mall-) · 高并发秒杀
+### [Mall](https://github.com/joker530-Y/Mall-) · 高并发秒杀与电商链路改造
+`Java` · `Spring Boot 3` · `MySQL` · `Redis Lua` · `RabbitMQ` · `Caffeine` · `Vue 3`
 
-基于 [macrozheng/mall](https://github.com/macrozheng/mall) 改造秒杀流程。用 Redis Lua 原子校验限购、拦截重复请求并预扣库存，再通过 RabbitMQ 异步创建订单。
+基于 [macrozheng/mall](https://github.com/macrozheng/mall) 重构秒杀核心链路：使用 Redis Lua 脚本原子完成限购、防重与库存预扣，通过 RabbitMQ 异步削峰落库；并补齐 `X-Request-Id` 下单幂等、支付幂等、对象归属校验与 Redis + Caffeine 两级缓存。
 
-单机 JMeter 测试中，500 个线程共发起 5,000 次请求，初始库存 100 件，最终生成 **100 笔订单**。异步方案的接口响应 P95 为 **15 ms**，包含排队和售罄响应，订单落库时间另计。
+单机 JMeter 压测（500 线程 × 10 轮，共 5,000 次请求，初始库存 100 件）：同步 DB 基线 P95 **929 ms**（Avg 442.1 ms）降至异步方案接口 P95 **15 ms**（Avg 6.75 ms，P99 28 ms），最终 DB 成交 **100 笔**、`oversold = 0`、`duplicateOrder = 0`（接口延迟包含排队与售罄快速响应，订单落库时间另计）。
 
-[查看压测对照与统计口径](https://github.com/joker530-Y/Mall-/blob/main/document/performance/seckill-phase1c-report.md) · [查看系统架构](https://github.com/joker530-Y/Mall-/blob/main/document/assets/architecture.png)
+[查看压测对照与统计口径](https://github.com/joker530-Y/Mall-/blob/main/document/performance/seckill-phase1c-report.md) · [查看系统架构图](https://github.com/joker530-Y/Mall-/blob/main/document/assets/architecture.png)
 
-### [LiveSub](https://github.com/joker530-Y/LiveSub) · 直播双语字幕
+### [Offer 捕手](https://github.com/joker530-Y/offer-catcher) · 校招岗位匹配与简历诊断
+`Java` · `PDF 解析` · `规则引擎` · `LLM 增强与降级` · `Docker`
 
-在 Chrome 里看外语直播时，Whisper 直接在浏览器中识别音频，优先使用 WebGPU，设备不支持时回退到 WASM。开启翻译后，扩展将识别出的文本发给翻译服务，边接收译文边显示双语字幕。
+纯 Java 实现的校招求职匹配与诊断工具：解析 PDF 简历生成画像，接入 12 家企业招聘官网适配器生成动态检索入口，并对照目标岗位 JD 输出匹配点、技能缺口与简历修改建议。采用**规则引擎打底 + 可选大模型增强**架构，大模型超时或未配置时仍可稳定完成诊断。
 
-### [Offer 捕手](https://github.com/joker530-Y/offer-catcher) · 校招岗位匹配
+### [VivaLab](https://github.com/joker530-Y/VivaLab) · 基于 Java 源码的后端模拟面试插件
+`Java 21` · `Node.js` · `OpenCode Plugin` · `AI 工作流`
 
-用 Java 解析 PDF 简历，根据技能和求职偏好生成企业官网检索入口。粘贴岗位描述后，可以逐项查看匹配点、技能缺口和简历修改建议。大模型超时或未配置时，规则引擎仍能完成诊断。
+扫描本地 Java 工程的类与方法结构，直接围绕真实业务代码展开架构决策追问、边界条件拷打、当场复盘与专项强化练习。
+
+### [LiveSub](https://github.com/joker530-Y/LiveSub) · 浏览器端侧 WebGPU 直播双语字幕扩展
+`Chrome MV3` · `Whisper WebGPU / WASM` · `流式翻译`
+
+无需本地后端服务，直接在浏览器中捕获标签页音频并运行 Whisper 语音识别（优先 WebGPU，不支持时自动回退 WASM），结合流式翻译边识别边叠加双语字幕。

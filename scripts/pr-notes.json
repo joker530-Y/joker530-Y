@@ -1,0 +1,76 @@
+{
+  "username": "joker530-Y",
+  "repo_display_names": {
+    "apache/dubbo": "Apache Dubbo",
+    "apache/rocketmq": "Apache RocketMQ",
+    "apache/rocketmq-apis": "Apache RocketMQ APIs",
+    "redis/lettuce": "Redis Lettuce",
+    "mysql/mysql-server": "MySQL Server",
+    "antvis/AVA": "AntV AVA",
+    "antvis/G2Plot": "AntV G2Plot",
+    "antvis/GPT-Vis": "AntV GPT-Vis"
+  },
+  "repo_priority": {
+    "apache/dubbo": 10,
+    "apache/rocketmq": 20,
+    "redis/lettuce": 25,
+    "mysql/mysql-server": 30,
+    "antvis/AVA": 40,
+    "antvis/G2Plot": 42,
+    "antvis/GPT-Vis": 45
+  },
+  "exclude": [
+    "apache/rocketmq-apis#118"
+  ],
+  "notes": {
+    "apache/dubbo#16774": {
+      "tag": "Java / RPC",
+      "summary": "为 Triple HTTP/2 协议补齐只读模式（advisory GOAWAY）行为验证测试，确保服务端进入只读态时不会提前触发完整关闭握手，直到显式 close。"
+    },
+    "antvis/AVA#1205": {
+      "tag": "DuckDB / TypeScript",
+      "summary": "新增 Sentry Cloud 只读 DuckDB 数据源适配器（+1,156/-1），支持按事件次数与受影响用户数双维度排查线上异常。"
+    },
+    "antvis/G2Plot#3959": {
+      "tag": "工程分析场景",
+      "summary": "新增路由级 JS 产物体积诊断分析场景，对比拆分 vendor chunk 后各路由首屏加载变化。"
+    },
+    "antvis/G2Plot#3951": {
+      "tag": "工程分析场景",
+      "summary": "新增 CI 重跑耗时排查复合分析场景，区分追加机器分钟最多与最需优先排查的失败任务。"
+    },
+    "antvis/AVA#1182": {
+      "tag": "示例与文档",
+      "summary": "编写共享单车供需与调度时机分析示例。"
+    },
+    "antvis/GPT-Vis#509": {
+      "tag": "数据可视化",
+      "summary": "基于 AntV G2 的 29 个 PR 数据制作交互作品《等一次合并，要多久？》。"
+    },
+    "apache/dubbo#16781": {
+      "tag": "Java / 多注册中心",
+      "summary": "多注册中心场景下隔离单个注册中心的 Provider 注册与元数据刷新异常，避免波及健康注册中心，并修复恢复后 Dubbo 与 Nacos 状态不一致问题。"
+    },
+    "apache/dubbo#16778": {
+      "tag": "Java / 服务发现",
+      "summary": "双 Nacos 注册中心且 `registry.check=false` 时隔离失败的服务发现订阅，让消费者继续通过健康注册中心启动，并在故障恢复后自动重试。"
+    },
+    "apache/dubbo#16785": {
+      "tag": "Java / 优雅停机",
+      "summary": "为元数据上报关闭路径增加重试调度守卫，避免停机阶段的延迟写入失败引发二次异常。"
+    },
+    "redis/lettuce#4081": {
+      "tag": "Java / Redis 客户端",
+      "summary": "新增 `ClientOptions.Builder.connectionInitializationTimeout(Duration)`，独立配置连接初始化超时，兼顾 TLS / Redis 握手与较短的命令超时。"
+    },
+    "apache/rocketmq#11744": {
+      "tag": "Java / 消息队列",
+      "extra_link": "（配套 [rocketmq-apis #118](https://github.com/apache/rocketmq-apis/pull/118)）",
+      "summary": "在消费积压查询响应中显式返回结果完整性标记，区分「真实零积压」与「部分 Broker 未响应」。"
+    },
+    "mysql/mysql-server#958": {
+      "tag": "MySQL / 复制",
+      "summary": "唯一键变更场景下按事件顺序应用 Update_rows，避免主从复制回放冲突。"
+    }
+  }
+}
