@@ -18,18 +18,20 @@
 - **[AntV GPT-Vis #509](https://github.com/antvis/GPT-Vis/pull/509)** · `2026-12-18` · `数据可视化`<br>
   基于 AntV G2 的 29 个 PR 数据制作交互作品《等一次合并，要多久？》。
 
-### 审核中（In Review · 6）
+### 审核中（In Review · 7）
 
-- **[Apache Dubbo #16781](https://github.com/apache/dubbo/pull/16781)** · `Open` · `Java / 多注册中心`<br>
-  多注册中心场景下隔离单个注册中心的 Provider 注册与元数据刷新异常，避免波及健康注册中心，并修复恢复后 Dubbo 与 Nacos 状态不一致问题。
 - **[Apache Dubbo #16785](https://github.com/apache/dubbo/pull/16785)** · `Open` · `Java / 优雅停机`<br>
   为元数据上报关闭路径增加重试调度守卫，避免停机阶段的延迟写入失败引发二次异常。
+- **[Apache Dubbo #16781](https://github.com/apache/dubbo/pull/16781)** · `Open` · `Java / 多注册中心`<br>
+  多注册中心场景下隔离单个注册中心的 Provider 注册与元数据刷新异常，避免波及健康注册中心，并修复恢复后 Dubbo 与 Nacos 状态不一致问题。
 - **[Apache Dubbo #16778](https://github.com/apache/dubbo/pull/16778)** · `Open` · `Java / 服务发现`<br>
   双 Nacos 注册中心且 `registry.check=false` 时隔离失败的服务发现订阅，让消费者继续通过健康注册中心启动，并在故障恢复后自动重试。
 - **[Redis Lettuce #4081](https://github.com/redis/lettuce/pull/4081)** · `Open` · `Java / Redis 客户端`<br>
   新增 `ClientOptions.Builder.connectionInitializationTimeout(Duration)`，独立配置连接初始化超时，兼顾 TLS / Redis 握手与较短的命令超时。
 - **[MySQL Server #958](https://github.com/mysql/mysql-server/pull/958)** · `Open` · `MySQL / 复制`<br>
   唯一键变更场景下按事件顺序应用 Update_rows，避免主从复制回放冲突。
+- **[AntV G2Plot #3966](https://github.com/antvis/G2Plot/pull/3966)** · `Open`<br>
+  feat(v3): add partition chart component (#3893)
 - **[Apache RocketMQ #11744](https://github.com/apache/rocketmq/pull/11744)**（配套 [rocketmq-apis #118](https://github.com/apache/rocketmq-apis/pull/118)） · `Draft` · `Java / 消息队列`<br>
   在消费积压查询响应中显式返回结果完整性标记，区分「真实零积压」与「部分 Broker 未响应」。
 <!-- PR_LIST:END -->
