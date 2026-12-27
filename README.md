@@ -18,7 +18,7 @@
 - **[AntV GPT-Vis #509](https://github.com/antvis/GPT-Vis/pull/509)** · `2026-12-18` · `数据可视化`<br>
   基于 AntV G2 的 29 个 PR 数据制作交互作品《等一次合并，要多久？》。
 
-### 审核中（In Review · 7）
+### 审核中（In Review · 10）
 
 - **[Apache Dubbo #16785](https://github.com/apache/dubbo/pull/16785)** · `Open` · `Java / 优雅停机`<br>
   为元数据上报关闭路径增加重试调度守卫，避免停机阶段的延迟写入失败引发二次异常。
@@ -32,6 +32,12 @@
   唯一键变更场景下按事件顺序应用 Update_rows，避免主从复制回放冲突。
 - **[AntV G2Plot #3966](https://github.com/antvis/G2Plot/pull/3966)** · `Open`<br>
   feat(v3): add partition chart component (#3893)
+- **[reactor/reactor-core #4571](https://github.com/reactor/reactor-core/pull/4571)** · `Open`<br>
+  Fix ParallelFlux.ordered() hanging when a rail fails
+- **[apache/paimon #12289](https://github.com/apache/paimon/pull/12289)** · `Open`<br>
+  [format] Write TIMESTAMP_LTZ values in UTC in JSON files
+- **[apache/pulsar #29409](https://github.com/apache/pulsar/pull/29409)** · `Open`<br>
+  [fix][client] Prevent stale epoch messages from completing pending receiveAsync requests after redelivery
 - **[Apache RocketMQ #11744](https://github.com/apache/rocketmq/pull/11744)**（配套 [rocketmq-apis #118](https://github.com/apache/rocketmq-apis/pull/118)） · `Draft` · `Java / 消息队列`<br>
   在消费积压查询响应中显式返回结果完整性标记，区分「真实零积压」与「部分 Broker 未响应」。
 <!-- PR_LIST:END -->
