@@ -3,7 +3,7 @@
 ## 开源贡献
 
 <!-- PR_LIST:START -->
-### 已合并（Merged · 6）
+### 已合并（Merged · 7）
 
 - **[Apache Dubbo #16774](https://github.com/apache/dubbo/pull/16774)** · `2026-12-22` · `Java / RPC`<br>
   为 Triple HTTP/2 协议补齐只读模式（advisory GOAWAY）行为验证测试，确保服务端进入只读态时不会提前触发完整关闭握手，直到显式 close。
@@ -17,13 +17,15 @@
   新增 CI 重跑耗时排查复合分析场景，区分追加机器分钟最多与最需优先排查的失败任务。
 - **[AntV GPT-Vis #509](https://github.com/antvis/GPT-Vis/pull/509)** · `2026-12-18` · `数据可视化`<br>
   基于 AntV G2 的 29 个 PR 数据制作交互作品《等一次合并，要多久？》。
+- **[apache/paimon #12289](https://github.com/apache/paimon/pull/12289)** · `2026-12-28`<br>
+  [format] Write TIMESTAMP_LTZ values in UTC in JSON files
 
-### 审核中（In Review · 10）
+### 审核中（In Review · 9）
 
-- **[Apache Dubbo #16785](https://github.com/apache/dubbo/pull/16785)** · `Open` · `Java / 优雅停机`<br>
-  为元数据上报关闭路径增加重试调度守卫，避免停机阶段的延迟写入失败引发二次异常。
 - **[Apache Dubbo #16781](https://github.com/apache/dubbo/pull/16781)** · `Open` · `Java / 多注册中心`<br>
   多注册中心场景下隔离单个注册中心的 Provider 注册与元数据刷新异常，避免波及健康注册中心，并修复恢复后 Dubbo 与 Nacos 状态不一致问题。
+- **[Apache Dubbo #16785](https://github.com/apache/dubbo/pull/16785)** · `Open` · `Java / 优雅停机`<br>
+  为元数据上报关闭路径增加重试调度守卫，避免停机阶段的延迟写入失败引发二次异常。
 - **[Apache Dubbo #16778](https://github.com/apache/dubbo/pull/16778)** · `Open` · `Java / 服务发现`<br>
   双 Nacos 注册中心且 `registry.check=false` 时隔离失败的服务发现订阅，让消费者继续通过健康注册中心启动，并在故障恢复后自动重试。
 - **[Redis Lettuce #4081](https://github.com/redis/lettuce/pull/4081)** · `Open` · `Java / Redis 客户端`<br>
@@ -32,12 +34,10 @@
   唯一键变更场景下按事件顺序应用 Update_rows，避免主从复制回放冲突。
 - **[AntV G2Plot #3966](https://github.com/antvis/G2Plot/pull/3966)** · `Open`<br>
   feat(v3): add partition chart component (#3893)
-- **[reactor/reactor-core #4571](https://github.com/reactor/reactor-core/pull/4571)** · `Open`<br>
-  Fix ParallelFlux.ordered() hanging when a rail fails
-- **[apache/paimon #12289](https://github.com/apache/paimon/pull/12289)** · `Open`<br>
-  [format] Write TIMESTAMP_LTZ values in UTC in JSON files
 - **[apache/pulsar #29409](https://github.com/apache/pulsar/pull/29409)** · `Open`<br>
   [fix][client] Prevent stale epoch messages from completing pending receiveAsync requests after redelivery
+- **[reactor/reactor-core #4571](https://github.com/reactor/reactor-core/pull/4571)** · `Open`<br>
+  Fix ParallelFlux.ordered() hanging when a rail fails
 - **[Apache RocketMQ #11744](https://github.com/apache/rocketmq/pull/11744)**（配套 [rocketmq-apis #118](https://github.com/apache/rocketmq-apis/pull/118)） · `Draft` · `Java / 消息队列`<br>
   在消费积压查询响应中显式返回结果完整性标记，区分「真实零积压」与「部分 Broker 未响应」。
 <!-- PR_LIST:END -->
