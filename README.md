@@ -3,7 +3,7 @@
 ## 开源贡献
 
 <!-- PR_LIST:START -->
-### 已合并（Merged · 7）
+### 已合并（Merged · 8）
 
 - **[Apache Dubbo #16774](https://github.com/apache/dubbo/pull/16774)** · `2026-12-22` · `Java / RPC`<br>
   为 Triple HTTP/2 协议补齐只读模式（advisory GOAWAY）行为验证测试，确保服务端进入只读态时不会提前触发完整关闭握手，直到显式 close。
@@ -11,6 +11,8 @@
   新增 Sentry Cloud 只读 DuckDB 数据源适配器（+1,156/-1），支持按事件次数与受影响用户数双维度排查线上异常。
 - **[AntV AVA #1182](https://github.com/antvis/AVA/pull/1182)** · `2026-12-22` · `示例与文档`<br>
   编写共享单车供需与调度时机分析示例。
+- **[AntV G2Plot #3966](https://github.com/antvis/G2Plot/pull/3966)** · `2026-12-28`<br>
+  feat(v3): add partition chart component (#3893)
 - **[AntV G2Plot #3959](https://github.com/antvis/G2Plot/pull/3959)** · `2026-12-23` · `工程分析场景`<br>
   新增路由级 JS 产物体积诊断分析场景，对比拆分 vendor chunk 后各路由首屏加载变化。
 - **[AntV G2Plot #3951](https://github.com/antvis/G2Plot/pull/3951)** · `2026-12-22` · `工程分析场景`<br>
@@ -20,7 +22,7 @@
 - **[apache/paimon #12289](https://github.com/apache/paimon/pull/12289)** · `2026-12-28`<br>
   [format] Write TIMESTAMP_LTZ values in UTC in JSON files
 
-### 审核中（In Review · 9）
+### 审核中（In Review · 8）
 
 - **[Apache Dubbo #16781](https://github.com/apache/dubbo/pull/16781)** · `Open` · `Java / 多注册中心`<br>
   多注册中心场景下隔离单个注册中心的 Provider 注册与元数据刷新异常，避免波及健康注册中心，并修复恢复后 Dubbo 与 Nacos 状态不一致问题。
@@ -32,8 +34,6 @@
   新增 `ClientOptions.Builder.connectionInitializationTimeout(Duration)`，独立配置连接初始化超时，兼顾 TLS / Redis 握手与较短的命令超时。
 - **[MySQL Server #958](https://github.com/mysql/mysql-server/pull/958)** · `Open` · `MySQL / 复制`<br>
   唯一键变更场景下按事件顺序应用 Update_rows，避免主从复制回放冲突。
-- **[AntV G2Plot #3966](https://github.com/antvis/G2Plot/pull/3966)** · `Open`<br>
-  feat(v3): add partition chart component (#3893)
 - **[apache/pulsar #29409](https://github.com/apache/pulsar/pull/29409)** · `Open`<br>
   [fix][client] Prevent stale epoch messages from completing pending receiveAsync requests after redelivery
 - **[reactor/reactor-core #4571](https://github.com/reactor/reactor-core/pull/4571)** · `Open`<br>
