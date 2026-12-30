@@ -3,7 +3,7 @@
 ## 开源贡献
 
 <!-- PR_LIST:START -->
-### 已合并（Merged · 8）
+### 已合并（Merged · 9）
 
 - **[Apache Dubbo #16774](https://github.com/apache/dubbo/pull/16774)** · `2026-12-22` · `Java / RPC`<br>
   为 Triple HTTP/2 协议补齐只读模式（advisory GOAWAY）行为验证测试，确保服务端进入只读态时不会提前触发完整关闭握手，直到显式 close。
@@ -19,10 +19,12 @@
   新增 CI 重跑耗时排查复合分析场景，区分追加机器分钟最多与最需优先排查的失败任务。
 - **[AntV GPT-Vis #509](https://github.com/antvis/GPT-Vis/pull/509)** · `2026-12-18` · `数据可视化`<br>
   基于 AntV G2 的 29 个 PR 数据制作交互作品《等一次合并，要多久？》。
+- **[agentic-os-org/ANOLISA #18183](https://github.com/agentic-os-org/ANOLISA/pull/18183)** · `2026-12-29`<br>
+  fix(skill): reject duplicate keys in json_get
 - **[apache/paimon #12289](https://github.com/apache/paimon/pull/12289)** · `2026-12-28`<br>
   [format] Write TIMESTAMP_LTZ values in UTC in JSON files
 
-### 审核中（In Review · 8）
+### 审核中（In Review · 9）
 
 - **[Apache Dubbo #16781](https://github.com/apache/dubbo/pull/16781)** · `Open` · `Java / 多注册中心`<br>
   多注册中心场景下隔离单个注册中心的 Provider 注册与元数据刷新异常，避免波及健康注册中心，并修复恢复后 Dubbo 与 Nacos 状态不一致问题。
@@ -34,6 +36,8 @@
   新增 `ClientOptions.Builder.connectionInitializationTimeout(Duration)`，独立配置连接初始化超时，兼顾 TLS / Redis 握手与较短的命令超时。
 - **[MySQL Server #958](https://github.com/mysql/mysql-server/pull/958)** · `Open` · `MySQL / 复制`<br>
   唯一键变更场景下按事件顺序应用 Update_rows，避免主从复制回放冲突。
+- **[apache/pulsar #29919](https://github.com/apache/pulsar/pull/29919)** · `Open`<br>
+  [fix][client] Skip stale epoch messages in zero-queue listener callbacks
 - **[apache/pulsar #29409](https://github.com/apache/pulsar/pull/29409)** · `Open`<br>
   [fix][client] Prevent stale epoch messages from completing pending receiveAsync requests after redelivery
 - **[reactor/reactor-core #4571](https://github.com/reactor/reactor-core/pull/4571)** · `Open`<br>
