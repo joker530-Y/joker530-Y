@@ -36,10 +36,10 @@
   新增 `ClientOptions.Builder.connectionInitializationTimeout(Duration)`，独立配置连接初始化超时，兼顾 TLS / Redis 握手与较短的命令超时。
 - **[MySQL Server #958](https://github.com/mysql/mysql-server/pull/958)** · `Open` · `MySQL / 复制`<br>
   唯一键变更场景下按事件顺序应用 Update_rows，避免主从复制回放冲突。
+- **[apache/pulsar #30177](https://github.com/apache/pulsar/pull/30177)** · `Open`<br>
+  [fix][client] Fix chunk mapping, permits and prefetch metrics on stale message drops
 - **[apache/pulsar #29919](https://github.com/apache/pulsar/pull/29919)** · `Open`<br>
   [fix][client] Skip stale epoch messages in zero-queue listener callbacks
-- **[apache/pulsar #29409](https://github.com/apache/pulsar/pull/29409)** · `Open`<br>
-  [fix][client] Prevent stale epoch messages from completing pending receiveAsync requests after redelivery
 - **[reactor/reactor-core #4571](https://github.com/reactor/reactor-core/pull/4571)** · `Open`<br>
   Fix ParallelFlux.ordered() hanging when a rail fails
 - **[Apache RocketMQ #11744](https://github.com/apache/rocketmq/pull/11744)**（配套 [rocketmq-apis #118](https://github.com/apache/rocketmq-apis/pull/118)） · `Draft` · `Java / 消息队列`<br>
